@@ -1,0 +1,160 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1800" height="1300" viewBox="0 0 1800 1300"><title>Product Architecture</title><defs>
+<marker id="a-green" markerWidth="9" markerHeight="9" refX="7" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L8 4.5L0 9Z" fill="#50C5A0"/></marker>
+<marker id="a-blue" markerWidth="9" markerHeight="9" refX="7" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L8 4.5L0 9Z" fill="#75A9FA"/></marker>
+<marker id="a-purple" markerWidth="9" markerHeight="9" refX="7" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L8 4.5L0 9Z" fill="#B39AF5"/></marker>
+<marker id="a-amber" markerWidth="9" markerHeight="9" refX="7" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L8 4.5L0 9Z" fill="#E5B66D"/></marker>
+<marker id="a-red" markerWidth="9" markerHeight="9" refX="7" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L8 4.5L0 9Z" fill="#EB8490"/></marker>
+<marker id="a-gray" markerWidth="9" markerHeight="9" refX="7" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L8 4.5L0 9Z" fill="#9DAEC4"/></marker>
+<marker id="a-edge" markerWidth="9" markerHeight="9" refX="7" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L8 4.5L0 9Z" fill="#6E829D"/></marker>
+</defs>
+<rect x="0" y="0" width="1800" height="1300" rx="0" fill="#0D1420" stroke="none" stroke-width="1.5"/>
+<text x="48" y="42" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="700" fill="#9DAEC4" text-anchor="start" letter-spacing="2">AUTODCA  /  PORTFOLIO  /  01</text>
+<text x="48" y="93" font-family="DejaVu Sans, Arial, sans-serif" font-size="43" font-weight="700" fill="#E3EAF5" text-anchor="start" letter-spacing="0">Product Architecture</text>
+<text x="48" y="129" font-family="DejaVu Sans, Arial, sans-serif" font-size="20" font-weight="400" fill="#AAB9CD" text-anchor="start" letter-spacing="0">Целевая логическая архитектура единого модульного приложения • ARCH-01 / 11.12.2026</text>
+<path d="M48 151 L1752 151" fill="none" stroke="#34435A" stroke-width="1.5"/>
+<rect x="48" y="170" width="1214" height="1030" rx="14" fill="#101A29" stroke="#75A9FA" stroke-width="1.5"/>
+<text x="66" y="200" font-family="DejaVu Sans, Arial, sans-serif" font-size="18" font-weight="700" fill="#75A9FA" text-anchor="start" letter-spacing="0">ЦЕЛЕВОЕ ПРИЛОЖЕНИЕ  /  SELF-HOSTED</text>
+<rect x="1285" y="170" width="467" height="1030" rx="14" fill="#101A29" stroke="#9DAEC4" stroke-width="1.5"/>
+<text x="1303" y="200" font-family="DejaVu Sans, Arial, sans-serif" font-size="18" font-weight="700" fill="#9DAEC4" text-anchor="start" letter-spacing="0">ФАКТИЧЕСКОЕ СОСТОЯНИЕ</text>
+<rect x="80" y="644" width="1150" height="340" rx="14" fill="#101A29" stroke="#E5B66D" stroke-width="1.5" stroke-dasharray="7 5"/>
+<text x="480" y="674" font-family="DejaVu Sans, Arial, sans-serif" font-size="18" font-weight="700" fill="#E5B66D" text-anchor="start" letter-spacing="0">ЗАЩИЩЁННЫЙ ФИНАНСОВЫЙ КОНТУР</text>
+<path d="M350 325 L350 358" fill="none" stroke="#75A9FA" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#a-blue)"/>
+<path d="M960 325 L960 358" fill="none" stroke="#75A9FA" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#a-blue)"/>
+<path d="M263 453 L263 488" fill="none" stroke="#75A9FA" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#a-blue)"/>
+<path d="M655 453 L655 488" fill="none" stroke="#75A9FA" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#a-blue)"/>
+<path d="M1047 453 L1047 488" fill="none" stroke="#75A9FA" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#a-blue)"/>
+<path d="M263 598 L263 700" fill="none" stroke="#75A9FA" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#a-blue)"/>
+<path d="M655 598 L655 624 L358 624 L358 700" fill="none" stroke="#75A9FA" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#a-blue)" stroke-dasharray="8 6"/>
+<path d="M1047 700 L1047 598" fill="none" stroke="#75A9FA" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#a-blue)" stroke-dasharray="8 6"/>
+<path d="M438 760 L478 760" fill="none" stroke="#75A9FA" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#a-blue)"/>
+<path d="M838 760 L878 760" fill="none" stroke="#75A9FA" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#a-blue)"/>
+<path d="M658 820 L658 850" fill="none" stroke="#75A9FA" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#a-blue)"/>
+<path d="M1047 820 L1047 850" fill="none" stroke="#75A9FA" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#a-blue)"/>
+<path d="M658 951 L658 1025" fill="none" stroke="#75A9FA" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#a-blue)"/>
+<rect x="80" y="218" width="540" height="107" rx="11" fill="#141F30" stroke="#75A9FA" stroke-width="1.4"/>
+<rect x="80" y="218" width="5" height="107" rx="2" fill="#75A9FA" stroke="none" stroke-width="1.5"/>
+<text x="97" y="248" font-family="DejaVu Sans, Arial, sans-serif" font-size="22" font-weight="700" fill="#E3EAF5" text-anchor="start" letter-spacing="0">Telegram Bot / Adapter</text>
+<text x="97" y="275" font-family="DejaVu Sans, Arial, sans-serif" font-size="18" font-weight="400" fill="#AAB9CD" text-anchor="start" letter-spacing="0">Уведомления и быстрые действия</text>
+<text x="97" y="312" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" font-weight="700" fill="#75A9FA" text-anchor="start" letter-spacing="0.45">ЦЕЛЬ • БОТ УЖЕ ЕСТЬ</text>
+<rect x="690" y="218" width="540" height="107" rx="11" fill="#141F30" stroke="#75A9FA" stroke-width="1.4"/>
+<rect x="690" y="218" width="5" height="107" rx="2" fill="#75A9FA" stroke="none" stroke-width="1.5"/>
+<text x="707" y="248" font-family="DejaVu Sans, Arial, sans-serif" font-size="22" font-weight="700" fill="#E3EAF5" text-anchor="start" letter-spacing="0">Telegram Mini App</text>
+<text x="707" y="275" font-family="DejaVu Sans, Arial, sans-serif" font-size="18" font-weight="400" fill="#AAB9CD" text-anchor="start" letter-spacing="0">Основной интерфейс управления</text>
+<text x="707" y="312" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" font-weight="700" fill="#75A9FA" text-anchor="start" letter-spacing="0.45">ЦЕЛЬ • UI-02</text>
+<rect x="245" y="358" width="820" height="95" rx="11" fill="#141F30" stroke="#75A9FA" stroke-width="1.4"/>
+<rect x="245" y="358" width="5" height="95" rx="2" fill="#75A9FA" stroke="none" stroke-width="1.5"/>
+<text x="262" y="388" font-family="DejaVu Sans, Arial, sans-serif" font-size="22" font-weight="700" fill="#E3EAF5" text-anchor="start" letter-spacing="0">Application Services / API</text>
+<text x="262" y="415" font-family="DejaVu Sans, Arial, sans-serif" font-size="18" font-weight="400" fill="#AAB9CD" text-anchor="start" letter-spacing="0">Общая логика • IDENTITY • проверка прав</text>
+<text x="262" y="440" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" font-weight="700" fill="#75A9FA" text-anchor="start" letter-spacing="0.45">ЦЕЛЕВОЙ СЛОЙ</text>
+<rect x="80" y="488" width="366" height="110" rx="11" fill="#141F30" stroke="#75A9FA" stroke-width="1.4"/>
+<rect x="80" y="488" width="5" height="110" rx="2" fill="#75A9FA" stroke="none" stroke-width="1.5"/>
+<text x="97" y="518" font-family="DejaVu Sans, Arial, sans-serif" font-size="22" font-weight="700" fill="#E3EAF5" text-anchor="start" letter-spacing="0">DCA Plans / Scheduler</text>
+<text x="97" y="545" font-family="DejaVu Sans, Arial, sans-serif" font-size="18" font-weight="400" fill="#AAB9CD" text-anchor="start" letter-spacing="0">Версии планов, расписания</text>
+<text x="97" y="569" font-family="DejaVu Sans, Arial, sans-serif" font-size="18" font-weight="400" fill="#AAB9CD" text-anchor="start" letter-spacing="0">PLAN / SCHEDULE</text>
+<rect x="472" y="488" width="366" height="110" rx="11" fill="#141F30" stroke="#75A9FA" stroke-width="1.4"/>
+<rect x="472" y="488" width="5" height="110" rx="2" fill="#75A9FA" stroke="none" stroke-width="1.5"/>
+<text x="489" y="518" font-family="DejaVu Sans, Arial, sans-serif" font-size="22" font-weight="700" fill="#E3EAF5" text-anchor="start" letter-spacing="0">Price Rules / Events</text>
+<text x="489" y="545" font-family="DejaVu Sans, Arial, sans-serif" font-size="18" font-weight="400" fill="#AAB9CD" text-anchor="start" letter-spacing="0">ALERTS • сигналы и предложения</text>
+<text x="489" y="569" font-family="DejaVu Sans, Arial, sans-serif" font-size="18" font-weight="400" fill="#AAB9CD" text-anchor="start" letter-spacing="0">Не grant; принятие через AUTH</text>
+<rect x="864" y="488" width="366" height="110" rx="11" fill="#141F30" stroke="#75A9FA" stroke-width="1.4"/>
+<rect x="864" y="488" width="5" height="110" rx="2" fill="#75A9FA" stroke="none" stroke-width="1.5"/>
+<text x="881" y="518" font-family="DejaVu Sans, Arial, sans-serif" font-size="22" font-weight="700" fill="#E3EAF5" text-anchor="start" letter-spacing="0">History / Analytics</text>
+<text x="881" y="545" font-family="DejaVu Sans, Arial, sans-serif" font-size="18" font-weight="400" fill="#AAB9CD" text-anchor="start" letter-spacing="0">ACCOUNTING / MARKET</text>
+<text x="881" y="569" font-family="DejaVu Sans, Arial, sans-serif" font-size="18" font-weight="400" fill="#AAB9CD" text-anchor="start" letter-spacing="0">Чтение авторитетных записей</text>
+<text x="510" y="617" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="600" fill="#75A9FA" text-anchor="middle" letter-spacing="0">Явное принятие предложения</text>
+<text x="1118" y="637" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="600" fill="#75A9FA" text-anchor="middle" letter-spacing="0">Чтение</text>
+<rect x="100" y="700" width="338" height="120" rx="11" fill="#141F30" stroke="#75A9FA" stroke-width="1.4"/>
+<rect x="100" y="700" width="5" height="120" rx="2" fill="#75A9FA" stroke="none" stroke-width="1.5"/>
+<text x="117" y="730" font-family="DejaVu Sans, Arial, sans-serif" font-size="21" font-weight="700" fill="#E3EAF5" text-anchor="start" letter-spacing="0">Financial Authorization</text>
+<text x="117" y="757" font-family="DejaVu Sans, Arial, sans-serif" font-size="18" font-weight="400" fill="#AAB9CD" text-anchor="start" letter-spacing="0">AUTH • проверка прав</text>
+<text x="117" y="781" font-family="DejaVu Sans, Arial, sans-serif" font-size="18" font-weight="400" fill="#AAB9CD" text-anchor="start" letter-spacing="0">Разрешённая попытка</text>
+<text x="117" y="807" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" font-weight="700" fill="#75A9FA" text-anchor="start" letter-spacing="0.45">ЦЕЛЕВОЙ КОНТРАКТ</text>
+<rect x="478" y="700" width="360" height="120" rx="11" fill="#141F30" stroke="#75A9FA" stroke-width="1.4"/>
+<rect x="478" y="700" width="5" height="120" rx="2" fill="#75A9FA" stroke="none" stroke-width="1.5"/>
+<text x="495" y="730" font-family="DejaVu Sans, Arial, sans-serif" font-size="22" font-weight="700" fill="#E3EAF5" text-anchor="start" letter-spacing="0">Purchase Lifecycle</text>
+<text x="495" y="757" font-family="DejaVu Sans, Arial, sans-serif" font-size="18" font-weight="400" fill="#AAB9CD" text-anchor="start" letter-spacing="0">Ордер • финансирование</text>
+<text x="495" y="781" font-family="DejaVu Sans, Arial, sans-serif" font-size="18" font-weight="400" fill="#AAB9CD" text-anchor="start" letter-spacing="0">Доставка • recovery</text>
+<text x="495" y="807" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" font-weight="700" fill="#75A9FA" text-anchor="start" letter-spacing="0.45">ЦЕЛЕВОЙ КОНТУР</text>
+<rect x="878" y="700" width="332" height="120" rx="11" fill="#141F30" stroke="#E5B66D" stroke-width="1.4"/>
+<rect x="878" y="700" width="5" height="120" rx="2" fill="#E5B66D" stroke="none" stroke-width="1.5"/>
+<text x="895" y="730" font-family="DejaVu Sans, Arial, sans-serif" font-size="22" font-weight="700" fill="#E3EAF5" text-anchor="start" letter-spacing="0">FinancialAuthority</text>
+<text x="895" y="757" font-family="DejaVu Sans, Arial, sans-serif" font-size="18" font-weight="400" fill="#AAB9CD" text-anchor="start" letter-spacing="0">Авторитетный учёт</text>
+<text x="895" y="781" font-family="DejaVu Sans, Arial, sans-serif" font-size="18" font-weight="400" fill="#AAB9CD" text-anchor="start" letter-spacing="0">Единственный writer</text>
+<text x="895" y="807" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" font-weight="700" fill="#E5B66D" text-anchor="start" letter-spacing="0.45">SYNTHETIC ACCEPT</text>
+<rect x="478" y="850" width="360" height="101" rx="11" fill="#141F30" stroke="#75A9FA" stroke-width="1.4"/>
+<rect x="478" y="850" width="5" height="101" rx="2" fill="#75A9FA" stroke="none" stroke-width="1.5"/>
+<text x="495" y="880" font-family="DejaVu Sans, Arial, sans-serif" font-size="19" font-weight="700" fill="#E3EAF5" text-anchor="start" letter-spacing="0">Provider / Wallet / Network</text>
+<text x="495" y="907" font-family="DejaVu Sans, Arial, sans-serif" font-size="18" font-weight="400" fill="#AAB9CD" text-anchor="start" letter-spacing="0">Адаптеры исполнения</text>
+<rect x="878" y="850" width="332" height="101" rx="11" fill="#141F30" stroke="#75A9FA" stroke-width="1.4"/>
+<rect x="878" y="850" width="5" height="101" rx="2" fill="#75A9FA" stroke="none" stroke-width="1.5"/>
+<text x="895" y="880" font-family="DejaVu Sans, Arial, sans-serif" font-size="22" font-weight="700" fill="#E3EAF5" text-anchor="start" letter-spacing="0">Persistence / SQLite</text>
+<text x="895" y="907" font-family="DejaVu Sans, Arial, sans-serif" font-size="18" font-weight="400" fill="#AAB9CD" text-anchor="start" letter-spacing="0">Авторитетные записи</text>
+<rect x="100" y="850" width="338" height="101" rx="11" fill="#141F30" stroke="#9DAEC4" stroke-width="1.4"/>
+<rect x="100" y="850" width="5" height="101" rx="2" fill="#9DAEC4" stroke="none" stroke-width="1.5"/>
+<text x="117" y="880" font-family="DejaVu Sans, Arial, sans-serif" font-size="20" font-weight="700" fill="#E3EAF5" text-anchor="start" letter-spacing="0">Границы безопасности</text>
+<text x="117" y="907" font-family="DejaVu Sans, Arial, sans-serif" font-size="18" font-weight="400" fill="#AAB9CD" text-anchor="start" letter-spacing="0">Без неявной авторизации;</text>
+<text x="117" y="931" font-family="DejaVu Sans, Arial, sans-serif" font-size="18" font-weight="400" fill="#AAB9CD" text-anchor="start" letter-spacing="0">fail-closed recovery.</text>
+<rect x="80" y="1025" width="758" height="140" rx="11" fill="#141F30" stroke="#9DAEC4" stroke-width="1.4"/>
+<rect x="80" y="1025" width="5" height="140" rx="2" fill="#9DAEC4" stroke="none" stroke-width="1.5"/>
+<text x="97" y="1055" font-family="DejaVu Sans, Arial, sans-serif" font-size="22" font-weight="700" fill="#E3EAF5" text-anchor="start" letter-spacing="0">Внешние интеграции</text>
+<text x="97" y="1082" font-family="DejaVu Sans, Arial, sans-serif" font-size="18" font-weight="400" fill="#AAB9CD" text-anchor="start" letter-spacing="0">FixedFloat • wallet / network adapters</text>
+<text x="97" y="1106" font-family="DejaVu Sans, Arial, sans-serif" font-size="18" font-weight="400" fill="#AAB9CD" text-anchor="start" letter-spacing="0">Telegram — пользовательский канал</text>
+<text x="97" y="1130" font-family="DejaVu Sans, Arial, sans-serif" font-size="18" font-weight="400" fill="#AAB9CD" text-anchor="start" letter-spacing="0">BTC delivery; market data — источник цен (open).</text>
+<rect x="878" y="1025" width="332" height="140" rx="11" fill="#141F30" stroke="#75A9FA" stroke-width="1.4"/>
+<rect x="878" y="1025" width="5" height="140" rx="2" fill="#75A9FA" stroke="none" stroke-width="1.5"/>
+<text x="895" y="1055" font-family="DejaVu Sans, Arial, sans-serif" font-size="21" font-weight="700" fill="#E3EAF5" text-anchor="start" letter-spacing="0">Data boundaries</text>
+<text x="895" y="1082" font-family="DejaVu Sans, Arial, sans-serif" font-size="18" font-weight="400" fill="#AAB9CD" text-anchor="start" letter-spacing="0">Планы, история, учёт.</text>
+<text x="895" y="1106" font-family="DejaVu Sans, Arial, sans-serif" font-size="18" font-weight="400" fill="#AAB9CD" text-anchor="start" letter-spacing="0">Целевая декомпозиция;</text>
+<text x="895" y="1130" font-family="DejaVu Sans, Arial, sans-serif" font-size="18" font-weight="400" fill="#AAB9CD" text-anchor="start" letter-spacing="0">storage детали открыты.</text>
+<rect x="1307" y="218" width="423" height="164" rx="11" fill="#141F30" stroke="#50C5A0" stroke-width="1.4"/>
+<rect x="1307" y="218" width="5" height="164" rx="2" fill="#50C5A0" stroke="none" stroke-width="1.5"/>
+<text x="1324" y="248" font-family="DejaVu Sans, Arial, sans-serif" font-size="22" font-weight="700" fill="#E3EAF5" text-anchor="start" letter-spacing="0">Python baseline</text>
+<text x="1324" y="275" font-family="DejaVu Sans, Arial, sans-serif" font-size="18" font-weight="400" fill="#AAB9CD" text-anchor="start" letter-spacing="0">Telegram, планы и scheduler</text>
+<text x="1324" y="299" font-family="DejaVu Sans, Arial, sans-serif" font-size="18" font-weight="400" fill="#AAB9CD" text-anchor="start" letter-spacing="0">FixedFloat, funding, receipts</text>
+<text x="1324" y="323" font-family="DejaVu Sans, Arial, sans-serif" font-size="18" font-weight="400" fill="#AAB9CD" text-anchor="start" letter-spacing="0">Reconciliation, SQLite, история</text>
+<text x="1324" y="369" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" font-weight="700" fill="#50C5A0" text-anchor="start" letter-spacing="0.45">РЕАЛИЗОВАНО В КОДЕ</text>
+<rect x="1307" y="401" width="423" height="139" rx="11" fill="#141F30" stroke="#E5B66D" stroke-width="1.4"/>
+<rect x="1307" y="401" width="5" height="139" rx="2" fill="#E5B66D" stroke="none" stroke-width="1.5"/>
+<text x="1324" y="431" font-family="DejaVu Sans, Arial, sans-serif" font-size="22" font-weight="700" fill="#E3EAF5" text-anchor="start" letter-spacing="0">Financial Safety</text>
+<text x="1324" y="458" font-family="DejaVu Sans, Arial, sans-serif" font-size="18" font-weight="400" fill="#AAB9CD" text-anchor="start" letter-spacing="0">FinancialAuthority / A1-R4 C2</text>
+<text x="1324" y="482" font-family="DejaVu Sans, Arial, sans-serif" font-size="18" font-weight="400" fill="#AAB9CD" text-anchor="start" letter-spacing="0">Corrective 02 R2: 116 PASS</text>
+<text x="1324" y="527" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" font-weight="700" fill="#E5B66D" text-anchor="start" letter-spacing="0.45">AUTHENTICATED SYNTHETIC SCOPE</text>
+<rect x="1307" y="559" width="423" height="139" rx="11" fill="#141F30" stroke="#EB8490" stroke-width="1.4"/>
+<rect x="1307" y="559" width="5" height="139" rx="2" fill="#EB8490" stroke="none" stroke-width="1.5"/>
+<text x="1324" y="589" font-family="DejaVu Sans, Arial, sans-serif" font-size="22" font-weight="700" fill="#E3EAF5" text-anchor="start" letter-spacing="0">Ограничения</text>
+<text x="1324" y="616" font-family="DejaVu Sans, Arial, sans-serif" font-size="18" font-weight="400" fill="#AAB9CD" text-anchor="start" letter-spacing="0">Stage 27 / remaining assessment</text>
+<text x="1324" y="640" font-family="DejaVu Sans, Arial, sans-serif" font-size="18" font-weight="400" fill="#AAB9CD" text-anchor="start" letter-spacing="0">Совместимость с целью NOT_PROVEN</text>
+<text x="1324" y="685" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" font-weight="700" fill="#EB8490" text-anchor="start" letter-spacing="0.45">BLOCKED • НЕ PRODUCTION</text>
+<rect x="1307" y="717" width="423" height="143" rx="11" fill="#141F30" stroke="#75A9FA" stroke-width="1.4"/>
+<rect x="1307" y="717" width="5" height="143" rx="2" fill="#75A9FA" stroke="none" stroke-width="1.5"/>
+<text x="1324" y="747" font-family="DejaVu Sans, Arial, sans-serif" font-size="22" font-weight="700" fill="#E3EAF5" text-anchor="start" letter-spacing="0">Открытые контракты</text>
+<text x="1324" y="774" font-family="DejaVu Sans, Arial, sans-serif" font-size="18" font-weight="400" fill="#AAB9CD" text-anchor="start" letter-spacing="0">AUTH / SCHEDULE / ACCOUNTING</text>
+<text x="1324" y="798" font-family="DejaVu Sans, Arial, sans-serif" font-size="18" font-weight="400" fill="#AAB9CD" text-anchor="start" letter-spacing="0">IDENTITY / MARKET / ALERTS</text>
+<text x="1324" y="822" font-family="DejaVu Sans, Arial, sans-serif" font-size="18" font-weight="400" fill="#AAB9CD" text-anchor="start" letter-spacing="0">Детали API и интеграции</text>
+<text x="1324" y="847" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" font-weight="700" fill="#75A9FA" text-anchor="start" letter-spacing="0.45">PROPOSED</text>
+<rect x="1307" y="879" width="423" height="139" rx="11" fill="#141F30" stroke="#9DAEC4" stroke-width="1.4"/>
+<rect x="1307" y="879" width="5" height="139" rx="2" fill="#9DAEC4" stroke="none" stroke-width="1.5"/>
+<text x="1324" y="909" font-family="DejaVu Sans, Arial, sans-serif" font-size="22" font-weight="700" fill="#E3EAF5" text-anchor="start" letter-spacing="0">Внешние интеграции</text>
+<text x="1324" y="936" font-family="DejaVu Sans, Arial, sans-serif" font-size="18" font-weight="400" fill="#AAB9CD" text-anchor="start" letter-spacing="0">Telegram • FixedFloat</text>
+<text x="1324" y="960" font-family="DejaVu Sans, Arial, sans-serif" font-size="18" font-weight="400" fill="#AAB9CD" text-anchor="start" letter-spacing="0">Wallet / network • market data</text>
+<text x="1324" y="1005" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" font-weight="700" fill="#9DAEC4" text-anchor="start" letter-spacing="0.45">MARKET PROVIDER — OPEN</text>
+<rect x="1307" y="1037" width="423" height="141" rx="11" fill="#141F30" stroke="#9DAEC4" stroke-width="1.4"/>
+<rect x="1307" y="1037" width="5" height="141" rx="2" fill="#9DAEC4" stroke="none" stroke-width="1.5"/>
+<text x="1324" y="1067" font-family="DejaVu Sans, Arial, sans-serif" font-size="22" font-weight="700" fill="#E3EAF5" text-anchor="start" letter-spacing="0">Граница ответственности</text>
+<text x="1324" y="1094" font-family="DejaVu Sans, Arial, sans-serif" font-size="18" font-weight="400" fill="#AAB9CD" text-anchor="start" letter-spacing="0">UI не изменяет финансовый учёт;</text>
+<text x="1324" y="1118" font-family="DejaVu Sans, Arial, sans-serif" font-size="18" font-weight="400" fill="#AAB9CD" text-anchor="start" letter-spacing="0">сигнал не даёт полномочий.</text>
+<text x="1324" y="1142" font-family="DejaVu Sans, Arial, sans-serif" font-size="18" font-weight="400" fill="#AAB9CD" text-anchor="start" letter-spacing="0">Нет доказательства deployment.</text>
+<path d="M48 1214 L1752 1214" fill="none" stroke="#34435A" stroke-width="1.5"/>
+<rect x="48" y="1228" width="12" height="12" rx="3" fill="#50C5A0" stroke="none" stroke-width="1.5"/>
+<text x="69" y="1240" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="400" fill="#AAB9CD" text-anchor="start" letter-spacing="0">Код</text>
+<rect x="223" y="1228" width="12" height="12" rx="3" fill="#75A9FA" stroke="none" stroke-width="1.5"/>
+<text x="244" y="1240" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="400" fill="#AAB9CD" text-anchor="start" letter-spacing="0">Цель</text>
+<rect x="398" y="1228" width="12" height="12" rx="3" fill="#E5B66D" stroke="none" stroke-width="1.5"/>
+<text x="419" y="1240" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="400" fill="#AAB9CD" text-anchor="start" letter-spacing="0">Синтетика</text>
+<rect x="573" y="1228" width="12" height="12" rx="3" fill="#EB8490" stroke="none" stroke-width="1.5"/>
+<text x="594" y="1240" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="400" fill="#AAB9CD" text-anchor="start" letter-spacing="0">Блокер</text>
+<rect x="748" y="1228" width="12" height="12" rx="3" fill="#9DAEC4" stroke="none" stroke-width="1.5"/>
+<text x="769" y="1240" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="400" fill="#AAB9CD" text-anchor="start" letter-spacing="0">Границы</text>
+<text x="48" y="1277" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="400" fill="#AAB9CD" text-anchor="start" letter-spacing="0">Источники: ARCHITECTURE • CONTRACTS • PRODUCT • STATUS</text>
+<text x="1752" y="1277" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="700" fill="#EB8490" text-anchor="end" letter-spacing="0">IN DEVELOPMENT  /  PRODUCTION NO-GO</text>
+</svg>
